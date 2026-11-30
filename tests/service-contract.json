@@ -1,0 +1,44 @@
+{
+  "extension": "google-search-by-ace-data-cloud",
+  "slug": "serp",
+  "endpoint": "https://serp.mcp.acedata.cloud/mcp",
+  "env_var": "ACEDATACLOUD_SERP_TOKEN",
+  "reference": "serp_list_search_types",
+  "lookup": null,
+  "source": "https://github.com/AceDataCloud/SerpMCP/tree/632d75028fa4a18be98b324a313aff6a932cef14",
+  "tool_parameters": {
+    "serp_list_search_types": [],
+    "serp_list_countries": [],
+    "serp_list_languages": [],
+    "serp_google_search": [
+      "query",
+      "search_type",
+      "country",
+      "language",
+      "time_range",
+      "image_size",
+      "number",
+      "page"
+    ],
+    "serp_google_images": [
+      "query",
+      "country",
+      "language",
+      "image_size",
+      "number",
+      "page"
+    ],
+    "serp_google_news": [
+      "query",
+      "country",
+      "language",
+      "time_range",
+      "number",
+      "page"
+    ]
+  },
+  "artwork": {
+    "source": "https://cdn.acedata.cloud/27e11e555d.png",
+    "sha256": "7b863f83754ed180846e3c0eec3903a11c5ff81db3297a756440c3edf6a16833"
+  }
+}
