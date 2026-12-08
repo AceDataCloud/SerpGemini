@@ -1,5 +1,7 @@
 # Gemini CLI 的 Google 搜索 扩展 · Ace Data Cloud
 
+新安装使用 `gemini extensions install https://github.com/AceDataCloud/SerpMCP`。已有用户可运行 `gemini extensions update google-search-by-ace-data-cloud`，按提示更新至迁移版，再检查更新以切换来源。保留原有的扩展名称和凭据设置。固定旧标签的安装请改用新仓库 URL。
+
 通过 Ace Data Cloud 调用 Google 网页、图片或新闻搜索，指定地区和语言并返回来源链接。 此扩展由 Ace Data Cloud 独立维护。
 
 [English](../README.md) · [应用和 API Key](https://platform.acedata.cloud/console/applications?utm_source=gemini-cli&utm_medium=referral&utm_campaign=evergreen&utm_content=serp-gemini) · [当前价格](https://platform.acedata.cloud/models?utm_source=gemini-cli&utm_medium=referral&utm_campaign=evergreen&utm_content=serp-gemini)
